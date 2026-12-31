@@ -1,0 +1,60 @@
+{
+  "papers": [
+    {
+      "period": "2026",
+      "title": "Matrix viscoelasticity amplifies pro-fibrotic crosstalk between cardiac fibroblasts and macrophages",
+      "details": "Atcha, H., Bishop, C. T., Molley, T. G., Banerjee, A., Balayan, A. & Engler, A. J. · Cell Reports",
+      "url": "https://doi.org/10.1016/j.celrep.2026.118041",
+      "category": "Research article"
+    },
+    {
+      "period": "2026",
+      "title": "Primer PICKR: literature-mined scoring platform for robust RT-qPCR primers",
+      "details": "Molley, T.*, Banerjee, A.*, Balayan, A., Robbins, J. K. & Engler, A. J. · Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-73648-2",
+      "category": "Co-first author · Research article"
+    },
+    {
+      "period": "2026",
+      "title": "Single-molecule spatial genomics reveals the multi-scale organization and plasticity of extrachromosomal DNA in glioblastoma",
+      "details": "Taylor, B., Dong, W., Keal, T., et al., including Banerjee, A. · bioRxiv",
+      "url": "https://doi.org/10.64898/2026.03.05.709911",
+      "category": "Preprint"
+    },
+    {
+      "period": "2025",
+      "title": "BRD2 bromodomain-mediated regulation of cell state plasticity modulates therapy response in glioblastoma",
+      "details": "Vadla, R., Taylor, B., et al.; Banerjee, A. · Neuro-Oncology",
+      "url": "https://doi.org/10.1093/neuonc/noaf169",
+      "category": "Research article"
+    },
+    {
+      "period": "2023",
+      "title": "Hydrogel-Based Tissue-Mimics for Vascular Regeneration and Tumor Angiogenesis",
+      "details": "In Regenerative Medicine: Emerging Techniques to Translation Approaches · Springer Nature",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-19-6008-6_8",
+      "category": "Book chapter"
+    },
+    {
+      "period": "2022",
+      "title": "A Micro-Scale Non-Linear Finite Element Model to Optimize the Mechanical Behavior of Bioprinted Constructs",
+      "details": "Banerjee, A.*, Datta, S.*, et al. · 3D Printing and Additive Manufacturing",
+      "url": "https://doi.org/10.1089/3dp.2021.0238",
+      "category": "First / equal-contribution author"
+    },
+    {
+      "period": "2022",
+      "title": "Finite Element Analysis of the Influence of Cyclic Strain on Cells Anchored to Substrates with Varying Properties",
+      "details": "Banerjee, A.*, Khan, M. P.*, et al. · Medical & Biological Engineering & Computing",
+      "url": "https://rdcu.be/cBu1e",
+      "category": "First / equal-contribution author"
+    },
+    {
+      "period": "2022",
+      "title": "Cell-Laden Alginate Hydrogel Modeling Using Three-Dimensional Microscale Finite Element Technique",
+      "details": "Banerjee, A.*, Datta, S.*, et al. · Journal of The Institution of Engineers (India): Series C",
+      "url": "https://rdcu.be/cFX4I",
+      "category": "First / equal-contribution author"
+    }
+  ]
+}
