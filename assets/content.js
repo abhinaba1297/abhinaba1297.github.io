@@ -31,7 +31,7 @@
   }
   function about(p) { return p.background?'<h2>Beyond the lab</h2>'+paras(p.background):''; }
   function location(p) {
-    return p.location?'<div class="location"><span class="section-kicker">Based at</span><strong>'+esc(p.location)+'</strong>'+(p.address?'<span>'+esc(p.address)+'</span>':'')+external(p.locationUrl,'Directions')+'</div>':'';
+    return p.location?'<div class="location"><span class="section-kicker">Work location</span><strong>'+esc(p.location)+'</strong>'+(p.address?'<span>'+esc(p.address)+'</span>':'')+external(p.locationUrl,'Directions')+'</div>':'';
   }
   function news(d,limit) {
     return arr(d.stories).slice(0,limit).map(x=>'<article><time>'+esc(x.period)+'</time><div class="story-body"><div>'+esc(x.title)+'</div>'+external(x.url,x.linkLabel || 'Read more','link-chip')+'</div>'+
