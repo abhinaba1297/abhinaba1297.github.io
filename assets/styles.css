@@ -140,7 +140,7 @@ a:focus-visible,button:focus-visible,.figure-track:focus-visible{outline:2px sol
 .stories article:not(:has(.news-photo)){grid-template-columns:minmax(80px,16%) minmax(0,1fr)}
 .story-body .link-chip{margin-top:10px}
 .news-photo{border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:#fffdf8}
-.news-photo img{aspect-ratio:16/10;object-fit:cover}
+.news-photo img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
 .news-photo figcaption{margin:0;padding:8px 10px;font:12px/1.45 Arial,sans-serif}
 .project-list .project{grid-template-columns:minmax(0,55%) minmax(0,40%);gap:5%;padding:42px 0}
 .project-list .no-media{grid-template-columns:minmax(0,78%)}
