@@ -1,0 +1,36 @@
+{
+  "projects": [
+    {
+      "category": "Doctoral research · UC San Diego",
+      "title": "How glioblastoma cells ‘educate’ one another to become more invasive",
+      "details": "Glioblastoma (GBM) is not one uniform tumor. Genetically distinct cells share the same space, exchange signals, and continually reshape how their neighbors behave. I study how wild-type EGFR and EGFRvIII subclones cooperate through cell adhesion–mediated intrinsic and extrinsic signaling.\n\nBy combining quantitative spinning-disk adhesion assays, fluorescent co-culture tracking, RNA sequencing, 3D spheroid invasion, and whole-brain light-sheet imaging, I am mapping a bidirectional form of cellular ‘education’ that reduces cell–ECM adhesion and promotes invasive phenotypes.",
+      "url": "https://be.ucsd.edu/sites/default/files/spotlights/pdfs/2023/Banerjee%20-%20Our%20Stories.pdf",
+      "photo": "/assets/lab.webp",
+      "caption": "At work in the lab · UC San Diego Bioengineering"
+    },
+    {
+      "category": "Research tools",
+      "title": "Primer PICKR",
+      "details": "How do you choose between hundreds of published primers for the same gene? We built Primer PICKR to turn evidence from the RT-qPCR literature into a searchable guide to primer selection.",
+      "url": "https://www.primerpickr.com",
+      "photo": "/assets/team.webp",
+      "caption": "The Primer PICKR team · Courtesy of the Engler Lab"
+    },
+    {
+      "category": "Cell mechanics · IIEST Shibpur",
+      "title": "Characterizing cell–substrate interactions under external stimuli",
+      "details": "The macroscopic behavior of a cell population begins with individual cells sensing and responding to the extracellular matrix. We developed three-dimensional models of circular and hemispherical cap-shaped cells adhered to substrates with varied roughness and subjected them to nano-indentation and cyclic loading.\n\nThe models predicted strain in individual cytoskeletal elements, whole-cell deformation, and loading–unloading plasticity while accounting for cytoskeletal degradation—bringing the simulations closer to the cell’s in-vivo mechanical environment.",
+      "url": "https://rdcu.be/cBu1e",
+      "photo": "",
+      "caption": ""
+    },
+    {
+      "category": "Biofabrication · IIEST Shibpur",
+      "title": "Modeling cell-seeded, 3D-bioprinted hydrogels",
+      "details": "Trial-and-error bioink optimization is slow, costly, and difficult to standardize. We built microscale, nonlinear finite-element models of strand- and honeycomb-shaped alginate–HeLa constructs, then fabricated and mechanically characterized matching bioprinted samples.\n\nThe work expanded to GelMA, collagen, and spider-silk hydrogels and predicted how cell fraction and spatial distribution change stress concentrations within a printed scaffold—offering a faster path toward better bioink and toolpath design.",
+      "url": "https://doi.org/10.1089/3dp.2021.0238",
+      "photo": "",
+      "caption": ""
+    }
+  ]
+}

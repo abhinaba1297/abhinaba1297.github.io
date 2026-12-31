@@ -1,0 +1,298 @@
+{
+  "media": {
+    "input": "assets",
+    "output": "/assets",
+    "extensions": [
+      "webp",
+      "jpg",
+      "jpeg",
+      "png",
+      "gif",
+      "avif"
+    ]
+  },
+  "content": [
+    {
+      "name": "profile",
+      "type": "file",
+      "label": "Home & contact",
+      "path": "_data/profile.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "institution",
+          "label": "Institution",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "position",
+          "label": "Current position",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "intro",
+          "label": "Scientific introduction",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "portrait",
+          "label": "Portrait",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Contact email",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "cv",
+          "label": "Public CV link",
+          "type": "string",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "news",
+      "type": "file",
+      "label": "News",
+      "path": "_data/news.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "stories",
+          "label": "Updates · first three appear on Home",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "News text",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "period",
+              "label": "Year or date range",
+              "type": "string",
+              "required": false
+            },
+            {
+              "name": "url",
+              "label": "Link (https://…)",
+              "type": "string",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "research",
+      "type": "file",
+      "label": "Research",
+      "path": "_data/research.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "projects",
+          "label": "Research projects",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "category",
+              "label": "Category or role",
+              "type": "string",
+              "required": false
+            },
+            {
+              "name": "details",
+              "label": "Description",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "url",
+              "label": "Link (https://…)",
+              "type": "string",
+              "required": false
+            },
+            {
+              "name": "photo",
+              "label": "Image",
+              "type": "image",
+              "required": false
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "type": "text",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "publications",
+      "type": "file",
+      "label": "Publications",
+      "path": "_data/publications.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "papers",
+          "label": "Publications",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "period",
+              "label": "Year or date range",
+              "type": "string",
+              "required": false
+            },
+            {
+              "name": "category",
+              "label": "Category or role",
+              "type": "string",
+              "required": false
+            },
+            {
+              "name": "details",
+              "label": "Authors and journal",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "url",
+              "label": "Link (https://…)",
+              "type": "string",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "professional",
+      "type": "file",
+      "label": "Professional",
+      "path": "_data/professional.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "sections",
+          "label": "Professional sections",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "entries",
+              "label": "Entries",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "type": "string",
+                  "required": true
+                },
+                {
+                  "name": "period",
+                  "label": "Year or date range",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "details",
+                  "label": "Description",
+                  "type": "text",
+                  "required": false
+                },
+                {
+                  "name": "url",
+                  "label": "Link (https://…)",
+                  "type": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gallery",
+      "type": "file",
+      "label": "Gallery",
+      "path": "_data/gallery.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "intro",
+          "label": "Personal introduction",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "photos",
+          "label": "Gallery photographs",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "photo",
+              "label": "Image",
+              "type": "image",
+              "required": true
+            },
+            {
+              "name": "caption",
+              "label": "Caption",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "url",
+              "label": "Link (https://…)",
+              "type": "string",
+              "required": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

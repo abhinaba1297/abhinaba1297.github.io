@@ -1,0 +1,17 @@
+{
+  "intro": "I grew up in Kolkata, the City of Joy, on the banks of the Ganges. I thrive on great food, engrossing books, and great company. Outside the lab, I love to paint.",
+  "photos": [
+    {
+      "title": "The Primer PICKR team",
+      "photo": "/assets/team.webp",
+      "caption": "With Thomas Molley and Alis Balayan · Engler Lab, 2026",
+      "url": "https://today.ucsd.edu/area-story/a-practical-tool-for-selecting-reliable-pcr-primers"
+    },
+    {
+      "title": "At the bench",
+      "photo": "/assets/lab.webp",
+      "caption": "UC San Diego Bioengineering research spotlight · 2023",
+      "url": "https://be.ucsd.edu/sites/default/files/spotlights/pdfs/2023/Banerjee%20-%20Our%20Stories.pdf"
+    }
+  ]
+}

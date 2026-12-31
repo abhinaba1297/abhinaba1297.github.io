@@ -1,0 +1,159 @@
+{
+  "sections": [
+    {
+      "title": "Appointments",
+      "entries": [
+        {
+          "period": "2022 — Present",
+          "title": "Graduate Researcher · PhD Candidate",
+          "details": "UC San Diego · Engler and Furnari Labs\nLead an interdisciplinary project connecting quantitative cell adhesion, tumor biology, transcriptomics, 3D invasion, and in-vivo imaging to study cooperative GBM invasion.",
+          "url": ""
+        },
+        {
+          "period": "2020 — 2022",
+          "title": "Research Assistant",
+          "details": "CHST + Aerospace & Applied Mechanics · IIEST Shibpur\nDeveloped experimental and computational approaches for cell–substrate mechanics, bioactive polymeric composites, and cell-laden 3D-bioprinted hydrogels.",
+          "url": ""
+        },
+        {
+          "period": "2019 — 2020",
+          "title": "Engineering Consultant",
+          "details": "M. N. Dastur & Co. Pvt. Ltd.\nBegan my career in engineering consulting before returning to research and moving toward problems in biomaterials and mechanobiology.",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "entries": [
+        {
+          "period": "2024 — Expected 2027",
+          "title": "PhD in Bioengineering",
+          "details": "University of California San Diego\nAdvisors: Prof. Adam J. Engler and Prof. Frank Furnari",
+          "url": ""
+        },
+        {
+          "period": "2022 — 2024",
+          "title": "MS in Bioengineering",
+          "details": "University of California San Diego\nGPA 3.9 / 4.0",
+          "url": ""
+        },
+        {
+          "period": "Summer 2024",
+          "title": "MicroMBA",
+          "details": "UC San Diego Rady School of Management\nCommercialization, finance, and the business of science",
+          "url": ""
+        },
+        {
+          "period": "2015 — 2019",
+          "title": "BTech in Mechanical Engineering",
+          "details": "IIEST Shibpur\nGPA 8.83 / 10",
+          "url": ""
+        },
+        {
+          "period": "2013 — 2015",
+          "title": "High School",
+          "details": "Hem Sheela Model School · Durgapur\nIndia",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Honors & awards",
+      "entries": [
+        {
+          "period": "2026",
+          "title": "UCSD GPSA Interdisciplinary Research Award",
+          "details": "One of five graduate students selected across UC San Diego",
+          "url": ""
+        },
+        {
+          "period": "2026",
+          "title": "CMBE Graduate Student Travel Award",
+          "details": "Cellular and molecular bioengineering research presentation",
+          "url": ""
+        },
+        {
+          "period": "2025",
+          "title": "UC San Diego GPSA Travel Grant",
+          "details": "Society for Neuro-Oncology Annual Meeting",
+          "url": ""
+        },
+        {
+          "period": "2021",
+          "title": "Prime Minister’s Research Fellowship",
+          "details": "National research fellowship · Government of India",
+          "url": ""
+        },
+        {
+          "period": "2013",
+          "title": "Science Talent Search Scholarship",
+          "details": "Top 50 students in India",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Teaching & mentoring",
+      "entries": [
+        {
+          "period": "",
+          "title": "Graduate teaching assistant",
+          "details": "I’ve taught seven courses reaching roughly 730 students at UC San Diego, including serving as lead TA for introductory fluid mechanics.",
+          "url": ""
+        },
+        {
+          "period": "",
+          "title": "Research mentorship",
+          "details": "I’ve mentored high school, undergraduate, and visiting master’s researchers and participated in UC San Diego peer mentorship programs.",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Presentations",
+      "entries": [
+        {
+          "period": "Oct 2025",
+          "title": "BMES Annual Meeting · San Diego",
+          "details": "Oral presentation on adhesion plasticity in glioblastoma.",
+          "url": "https://www.linkedin.com/posts/abhinaba-banerjee_bmes-bmes2025-glioblastoma-activity-7382248652448247808-UJwU"
+        }
+      ]
+    },
+    {
+      "title": "Service",
+      "entries": [
+        {
+          "period": "",
+          "title": "Peer review",
+          "details": "Scientific Reports and Journal of The Institution of Engineers (India): Series C.",
+          "url": ""
+        },
+        {
+          "period": "",
+          "title": "UC San Diego Venture Fellows",
+          "details": "Customer discovery and market research on hydrogel testing.",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Patent applications",
+      "entries": [
+        {
+          "period": "Mar 2025",
+          "title": "Coverslip Holder",
+          "details": "US provisional application · 63/768,727",
+          "url": ""
+        },
+        {
+          "period": "Oct 2025",
+          "title": "Primer PICKR",
+          "details": "US provisional application",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
