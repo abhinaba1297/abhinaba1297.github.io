@@ -1,30 +1,34 @@
 {
   "projects": [
     {
-      "category": "Graduate & doctoral research · UC San Diego",
       "title": "Cellular crosstalk and invasive behavior in glioblastoma",
-      "details": "Glioblastoma is characterized by genetic and phenotypic heterogeneity, with distinct tumor cell populations sharing a dynamic microenvironment. My research examines how EGFR-diverse populations interact and how their reciprocal signaling and cell–matrix interactions influence the mechanical properties and invasive behavior of the tumor.\n\nI combine quantitative adhesion measurements, cell-culture models and molecular approaches with three-dimensional models of invasion to investigate how mechanical and biochemical cues shape tumor cell states. The broader goal is to understand how cooperative behavior contributes to glioblastoma progression.",
+      "category": "Graduate & doctoral research · UC San Diego",
       "period": "Sep 2022 — Present",
+      "details": "Glioblastoma is characterized by genetic and phenotypic heterogeneity, with distinct tumor cell populations sharing a dynamic microenvironment. My research examines how EGFR-diverse populations interact and how their reciprocal signaling and cell–matrix interactions influence the mechanical properties and invasive behavior of the tumor.\n\nI combine quantitative adhesion measurements, cell-culture models and molecular approaches with three-dimensional models of invasion to investigate how mechanical and biochemical cues shape tumor cell states. The broader goal is to understand how cooperative behavior contributes to glioblastoma progression.",
       "links": [
         {
-          "label": "Research spotlight",
-          "url": "https://be.ucsd.edu/sites/default/files/spotlights/pdfs/2023/Banerjee%20-%20Our%20Stories.pdf"
+          "label": "Abstract",
+          "url": "https://aacrjournals.org/cancerres/article/86/7_Supplement/7483/780805"
         }
       ],
       "figures": [
         {
-          "photo": "/assets/lab.webp",
-          "caption": "At work in the lab · UC San Diego Bioengineering",
-          "alt": "At work in the lab · UC San Diego Bioengineering",
-          "source": ""
+          "photo": "/assets/Screenshot 2026-12-31 at 9.29.28 AM.png",
+          "caption": "GBM EGFR-clone invasion through 3D ECM.",
+          "alt": "GBM EGFR-clone invasion through 3D ECM."
+        },
+        {
+          "photo": "/assets/Screenshot 2026-12-31 at 9.33.19 AM.png",
+          "caption": "Rapid whole Brain Clearing ",
+          "alt": "Rapid whole Brain Clearing "
         }
       ]
     },
     {
-      "category": "Graduate research · Research tools · UC San Diego",
       "title": "Primer PICKR",
-      "details": "Primer PICKR is a literature-mining and scoring platform for selecting reliable RT–qPCR primer pairs. As a co-first author, I helped build a searchable resource that integrates evidence from published studies with primer biophysics and compatibility, making it easier to identify promising primers and reduce trial-and-error screening.",
+      "category": "Graduate research · Research tools · UC San Diego",
       "period": "2026 · Publication & launch",
+      "details": "Primer PICKR is a literature-mining and scoring platform for selecting reliable RT–qPCR primer pairs. As a co-first author, I helped build a searchable resource that integrates evidence from published studies with primer biophysics and compatibility, making it easier to identify promising primers and reduce trial-and-error screening.",
       "links": [
         {
           "label": "Explore the tool",
@@ -43,8 +47,7 @@
         {
           "photo": "/assets/team.webp",
           "caption": "The Primer PICKR team · Courtesy of the Engler Lab",
-          "alt": "The Primer PICKR team · Courtesy of the Engler Lab",
-          "source": ""
+          "alt": "The Primer PICKR team · Courtesy of the Engler Lab"
         },
         {
           "photo": "/assets/pickr-workflow.webp",
@@ -59,27 +62,35 @@
       "category": "Pre-doctoral research · IIT Madras",
       "period": "Jan 2021 — Jun 2022",
       "details": "Developed porous PEG–fibrinogen hydrogel systems as three-dimensional in vitro environments to encapsulate cells and investigate cancer mechanobiology. The work explored fundamental questions in cancer cell migration using spheroid-containing hydrogel microspheres.",
-      "links": [],
-      "figures": []
+      "links": [
+        {
+          "label": "Book Chapter",
+          "url": "https://link.springer.com/chapter/10.1007/978-981-19-6008-6_8"
+        }
+      ],
+      "figures": [
+        {
+          "photo": "/assets/Website Image.png"
+        }
+      ]
     },
     {
-      "category": "Early-career research · IIEST Shibpur",
       "title": "Characterizing cell–substrate interactions under external stimuli",
-      "details": "The macroscopic behavior of a cell population begins with individual cells sensing and responding to the extracellular matrix. We developed three-dimensional models of circular and hemispherical cap-shaped cells adhered to substrates with varied roughness and subjected them to nano-indentation and cyclic loading.\n\nThe models predicted strain in individual cytoskeletal elements, whole-cell deformation, and loading–unloading plasticity while accounting for cytoskeletal degradation—bringing the simulations closer to the cell’s in-vivo mechanical environment.",
+      "category": "Early-career research · IIEST Shibpur",
       "period": "Oct 2019 — Aug 2021",
+      "details": "The macroscopic behavior of a cell population begins with individual cells sensing and responding to the extracellular matrix. We developed three-dimensional models of circular and hemispherical cap-shaped cells adhered to substrates with varied roughness and subjected them to nano-indentation and cyclic loading.\n\nThe models predicted strain in individual cytoskeletal elements, whole-cell deformation, and loading–unloading plasticity while accounting for cytoskeletal degradation—bringing the simulations closer to the cell’s in-vivo mechanical environment.",
       "links": [
         {
           "label": "Read the article",
           "url": "https://rdcu.be/cBu1e"
         }
-      ],
-      "figures": []
+      ]
     },
     {
-      "category": "Undergraduate & early-career research · IIEST Shibpur",
       "title": "Modeling cell-seeded, 3D-bioprinted hydrogels",
-      "details": "Trial-and-error bioink optimization is slow, costly, and difficult to standardize. We built microscale, nonlinear finite-element models of strand- and honeycomb-shaped alginate–HeLa constructs, then fabricated and mechanically characterized matching bioprinted samples.\n\nThe work expanded to GelMA, collagen, and spider-silk hydrogels and predicted how cell fraction and spatial distribution change stress concentrations within a printed scaffold—offering a faster path toward better bioink and toolpath design.",
+      "category": "Undergraduate & early-career research · IIEST Shibpur",
       "period": "Sep 2017 — Mar 2020",
+      "details": "Trial-and-error bioink optimization is slow, costly, and difficult to standardize. We built microscale, nonlinear finite-element models of strand- and honeycomb-shaped alginate–HeLa constructs, then fabricated and mechanically characterized matching bioprinted samples.\n\nThe work expanded to GelMA, collagen, and spider-silk hydrogels and predicted how cell fraction and spatial distribution change stress concentrations within a printed scaffold—offering a faster path toward better bioink and toolpath design.",
       "links": [
         {
           "label": "Bioprinting article",
@@ -89,9 +100,7 @@
           "label": "Hydrogel modeling article",
           "url": "https://rdcu.be/cFX4I"
         }
-      ],
-      "figures": []
+      ]
     }
   ]
 }
-
