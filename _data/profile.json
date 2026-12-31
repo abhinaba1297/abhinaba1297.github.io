@@ -1,8 +1,26 @@
 {
   "institution": "UC San Diego",
   "position": "PhD Candidate in Bioengineering",
-  "intro": "I study how cells stick to their surroundings and communicate with one another. In glioblastoma, I ask how these interactions help tumor cells move through the brain.",
+  "intro": "My research lies at the intersection of cancer mechanobiology, cell biophysics and bioengineering. I am particularly interested in how cells sense and respond to their physical microenvironment, and how communication between genetically distinct cell populations shapes the collective behavior of tissues and tumors.",
   "portrait": "/assets/portrait.webp",
   "email": "abbanerjee@ucsd.edu",
-  "cv": "https://drive.google.com/drive/folders/1Mb7jzAMsckRTlJ3_C41AL1zY1IQldB-J?usp=sharing"
+  "cv": "https://drive.google.com/drive/folders/1Mb7jzAMsckRTlJ3_C41AL1zY1IQldB-J?usp=sharing",
+  "doctoral": "At UC San Diego, my doctoral research focuses on glioblastoma (GBM), an aggressive brain malignancy marked by profound intratumoral heterogeneity. I investigate how interactions between genetically distinct tumor cell populations influence cell–matrix adhesion, phenotypic plasticity and invasive behavior. Combining quantitative biophysical assays with molecular and three-dimensional experimental models, I aim to understand how the interplay between physical and biochemical signals contributes to tumor progression.",
+  "plain": "In simple terms, I ask how cancer cells influence one another and their surroundings to become more invasive.",
+  "background": "I grew up in Kolkata, India—the City of Joy, on the banks of the Ganges. Before coming to UC San Diego, I studied mechanical engineering at IIEST Shibpur and worked on biologically relevant soft materials, combining computational modeling and experimental methods. Outside the laboratory, I love painting, engrossing books, great food and good company.",
+  "affiliations": [
+    {
+      "label": "Prof. Adam J. Engler · Engler Lab",
+      "url": "https://ecm.ucsd.edu/"
+    },
+    {
+      "label": "Prof. Frank B. Furnari · Furnari Lab",
+      "url": "https://www.furnarilab.com/"
+    }
+  ],
+  "affiliationIntro": "I am co-advised by",
+  "location": "Sanford Consortium for Regenerative Medicine",
+  "address": "2880 Torrey Pines Scenic Drive · La Jolla, CA 92037",
+  "locationUrl": "https://stemcellprogram.ucsd.edu/_files/directions-and-map.html"
 }
+

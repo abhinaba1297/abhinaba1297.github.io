@@ -38,6 +38,69 @@
           "required": true
         },
         {
+          "name": "doctoral",
+          "label": "Current research · scientific paragraph",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "plain",
+          "label": "In simple terms · optional",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "background",
+          "label": "Personal background · optional",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "affiliationIntro",
+          "label": "Affiliation introduction",
+          "type": "string",
+          "required": false
+        },
+        {
+          "name": "affiliations",
+          "label": "Lab / advisor links",
+          "type": "object",
+          "required": false,
+          "list": true,
+          "fields": [
+            {
+              "name": "label",
+              "label": "Display label",
+              "type": "string",
+              "required": false
+            },
+            {
+              "name": "url",
+              "label": "Website (https://…)",
+              "type": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "location",
+          "label": "Work location",
+          "type": "string",
+          "required": false
+        },
+        {
+          "name": "address",
+          "label": "Work address",
+          "type": "string",
+          "required": false
+        },
+        {
+          "name": "locationUrl",
+          "label": "Directions link (https://…)",
+          "type": "string",
+          "required": false
+        },
+        {
           "name": "portrait",
           "label": "Portrait",
           "type": "image",
@@ -87,6 +150,24 @@
               "label": "Link (https://…)",
               "type": "string",
               "required": false
+            },
+            {
+              "name": "linkLabel",
+              "label": "Link button label (e.g. Read the article)",
+              "type": "string",
+              "required": false
+            },
+            {
+              "name": "photo",
+              "label": "Optional news image",
+              "type": "image",
+              "required": false
+            },
+            {
+              "name": "caption",
+              "label": "Image caption / credit",
+              "type": "text",
+              "required": false
             }
           ]
         }
@@ -118,28 +199,70 @@
               "required": false
             },
             {
+              "name": "period",
+              "label": "Project timeline (e.g. 2022 — Present)",
+              "type": "string",
+              "required": false
+            },
+            {
               "name": "details",
               "label": "Description",
               "type": "text",
               "required": false
             },
             {
-              "name": "url",
-              "label": "Link (https://…)",
-              "type": "string",
-              "required": false
+              "name": "links",
+              "label": "Links · add as many as needed",
+              "type": "object",
+              "required": false,
+              "list": true,
+              "fields": [
+                {
+                  "name": "label",
+                  "label": "Button label (e.g. The article)",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "url",
+                  "label": "URL (https://…)",
+                  "type": "string",
+                  "required": false
+                }
+              ]
             },
             {
-              "name": "photo",
-              "label": "Image",
-              "type": "image",
-              "required": false
-            },
-            {
-              "name": "caption",
-              "label": "Caption",
-              "type": "text",
-              "required": false
+              "name": "figures",
+              "label": "Figures & photographs · one or many",
+              "type": "object",
+              "required": false,
+              "list": true,
+              "fields": [
+                {
+                  "name": "photo",
+                  "label": "Figure or photograph",
+                  "type": "image",
+                  "required": true
+                },
+                {
+                  "name": "caption",
+                  "label": "Caption / credit",
+                  "type": "text",
+                  "required": false
+                },
+                {
+                  "name": "alt",
+                  "label": "Accessible image description",
+                  "type": "string",
+                  "required": false
+                },
+                {
+                  "name": "source",
+                  "label": "Optional source link (https://…)",
+                  "type": "string",
+                  "required": false
+                }
+              ]
             }
           ]
         }
@@ -240,6 +363,13 @@
                   "label": "Link (https://…)",
                   "type": "string",
                   "required": false
+                },
+                {
+                  "name": "bullets",
+                  "label": "Optional bullets · add each item separately",
+                  "type": "string",
+                  "required": false,
+                  "list": true
                 }
               ]
             }
@@ -296,3 +426,4 @@
     }
   ]
 }
+
