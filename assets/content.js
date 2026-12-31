@@ -6,7 +6,19 @@
   const arr = x => Array.isArray(x) ? x.filter(v => v && typeof v === 'object') : [];
   function url(x, media=false) {
     const s = str(x).trim();
-    if (/^\/assets\/[a-zA-Z0-9_./% -]+$/.test(s) && !s.includes('..') && !/%2f|%5c|%2e/i.test(s)) return s;
+    // CMS uploads can contain Unicode, spaces and punctuation in their filenames.
+    // Encode each path segment independently; never permit traversal or encoded separators.
+    if (s.startsWith('/assets/')) {
+      try {
+        const parts = s.slice('/assets/'.length).split('/').map(part => {
+          let decoded;
+          try { decoded = decodeURIComponent(part); } catch { decoded = part; }
+          if (!decoded || decoded === '.' || decoded === '..' || /[\/\\\x00-\x1f\x7f]/.test(decoded) || /%(?:2e|2f|5c)/i.test(decoded)) throw Error('Invalid asset path');
+          return encodeURIComponent(decoded);
+        });
+        return '/assets/' + parts.join('/');
+      } catch { return ''; }
+    }
     if (media) return '';
     try { const u = new URL(s); return u.protocol === 'https:' && !u.username && !u.password ? u.href : ''; } catch { return ''; }
   }
