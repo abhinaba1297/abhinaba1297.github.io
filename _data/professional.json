@@ -143,6 +143,20 @@
       "title": "Presentations",
       "entries": [
         {
+          "period": "2026",
+          "title": "BMES Annual Meeting",
+          "details": "Oral presentation · Primer PICKR: Learning from published RT–qPCR experiments to rank primer pairs.",
+          "url": "",
+          "bullets": []
+        },
+        {
+          "period": "2026",
+          "title": "CMBE Conference",
+          "details": "Oral presentation on glioblastoma (GBM) research, supported by the CMBE Graduate Student Travel Award.",
+          "url": "",
+          "bullets": []
+        },
+        {
           "period": "Oct 2025",
           "title": "BMES Annual Meeting · San Diego",
           "details": "Oral presentation on adhesion plasticity in glioblastoma.",
@@ -157,9 +171,17 @@
         {
           "period": "",
           "title": "Peer review",
-          "details": "Scientific Reports and Journal of The Institution of Engineers (India): Series C.",
+          "details": "Ad hoc reviewer for the following journals:",
           "url": "",
-          "bullets": []
+          "bullets": [
+            "Biology Direct",
+            "Cancer Immunology, Immunotherapy",
+            "Journal of Neuro-Oncology",
+            "Journal of The Institution of Engineers (India): Series C",
+            "npj Precision Oncology",
+            "Scientific Reports",
+            "Signal Transduction and Targeted Therapy"
+          ]
         },
         {
           "period": "",
@@ -191,4 +213,3 @@
     }
   ]
 }
-
