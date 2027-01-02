@@ -7,7 +7,7 @@
   "cv": "https://drive.google.com/drive/folders/1Mb7jzAMsckRTlJ3_C41AL1zY1IQldB-J?usp=sharing",
   "doctoral": "At UC San Diego, my doctoral research focuses on glioblastoma (GBM), an aggressive brain malignancy marked by profound intratumoral heterogeneity. I investigate how interactions between genetically distinct tumor cell populations influence cell–matrix adhesion, phenotypic plasticity and invasive behavior. Combining quantitative biophysical assays with molecular and three-dimensional experimental models, I aim to understand how the interplay between physical and biochemical signals contributes to tumor progression.",
   "plain": "In simple terms, I ask how cancer cells influence one another and their surroundings to become more invasive.",
-  "background": "I grew up in Kolkata, India—the City of Joy, on the banks of the Ganges. Before coming to UC San Diego, I studied mechanical engineering at IIEST Shibpur and worked on biologically relevant soft materials, combining computational modeling and experimental methods. Outside the laboratory, I love painting, engrossing books, great food and good company.",
+  "background": "I grew up in Kolkata, India—the City of Joy, on the banks of the Ganges. Before coming to UC San Diego, I studied mechanical engineering at IIEST Shibpur and worked on biologically relevant soft materials, combining computational modeling and experimental methods.\n\nThese days in San Diego, I make time for workouts and tennis. Painting is how I slow down, and the changing light along the La Jolla coast gives me plenty of ideas for my next canvas. One thing that hasn’t changed since Kolkata: I still thrive on great food, engrossing books, and great company.",
   "affiliations": [
     {
       "label": "Prof. Adam J. Engler · Engler Lab",
@@ -23,4 +23,3 @@
   "address": "2880 Torrey Pines Scenic Drive · La Jolla, CA 92037",
   "locationUrl": "https://stemcellprogram.ucsd.edu/_files/directions-and-map.html"
 }
-
