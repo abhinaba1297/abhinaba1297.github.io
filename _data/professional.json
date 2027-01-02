@@ -71,6 +71,13 @@
       "entries": [
         {
           "period": "2026",
+          "title": "Rita L. Atkinson Fellowship",
+          "details": "UC San Diego",
+          "url": "",
+          "bullets": []
+        },
+        {
+          "period": "2026",
           "title": "UCSD GPSA Interdisciplinary Research Award",
           "details": "One of five graduate students selected across UC San Diego",
           "url": "",
@@ -140,26 +147,26 @@
       ]
     },
     {
-      "title": "Presentations",
+      "title": "Selected conference talks",
       "entries": [
         {
           "period": "2026",
-          "title": "BMES Annual Meeting",
-          "details": "Oral presentation · Primer PICKR: Learning from published RT–qPCR experiments to rank primer pairs.",
+          "title": "BMES Annual Meeting · Orlando, Florida",
+          "details": "Primer PICKR: Learning from published RT–qPCR experiments to rank primer pairs",
           "url": "",
           "bullets": []
         },
         {
           "period": "2026",
-          "title": "CMBE Conference",
-          "details": "Oral presentation on glioblastoma (GBM) research, supported by the CMBE Graduate Student Travel Award.",
+          "title": "CMBE Conference · Puerto Rico",
+          "details": "Glioblastoma (GBM) research · Supported by the CMBE Graduate Student Travel Award",
           "url": "",
           "bullets": []
         },
         {
           "period": "Oct 2025",
-          "title": "BMES Annual Meeting · San Diego",
-          "details": "Oral presentation on adhesion plasticity in glioblastoma.",
+          "title": "BMES Annual Meeting · San Diego, California",
+          "details": "Adhesion plasticity in glioblastoma",
           "url": "https://www.linkedin.com/posts/abhinaba-banerjee_bmes-bmes2025-glioblastoma-activity-7382248652448247808-UJwU",
           "bullets": []
         }
@@ -196,16 +203,16 @@
       "title": "Patent applications",
       "entries": [
         {
-          "period": "Mar 2025",
-          "title": "Coverslip Holder",
-          "details": "US provisional application · 63/768,727",
+          "period": "Nov 21, 2025",
+          "title": "Primer PICKR",
+          "details": "U.S. provisional application · 63/922,907",
           "url": "",
           "bullets": []
         },
         {
-          "period": "Oct 2025",
-          "title": "Primer PICKR",
-          "details": "US provisional application",
+          "period": "Mar 2025",
+          "title": "Coverslip Holder",
+          "details": "U.S. provisional application · 63/768,727",
           "url": "",
           "bullets": []
         }

@@ -194,10 +194,14 @@ footer.frame .footer-email{grid-column:2;grid-row:1;font-size:13px}
 
 /* Compact bibliography, without changing research or professional headings. */
 .publication-list .entry{padding:16px 0;grid-template-columns:clamp(72px,10%,120px) minmax(0,1fr)}
-.publication-list h3{font-size:clamp(18px,1.6cqw,21px);line-height:1.26;margin:3px 0 5px;text-wrap:pretty;letter-spacing:-.012em}
-.publication-list p{font-size:15px;line-height:1.45}
+.publication-list h3,.compact-list h3{font-size:clamp(18px,1.6cqw,21px);line-height:1.26;margin:3px 0 5px;text-wrap:pretty;letter-spacing:-.012em}
+.publication-list p,.compact-list p{font-size:15px;line-height:1.45}
 .publication-list small{font-size:13px}
 .about-copy p{grid-column:-2/-1}
 @container(max-width:760px){
  .publication-list .entry{grid-template-columns:1fr;gap:2px;padding:14px 0}
 }
+
+.group.compact-list article{padding:14px 0}
+.group.compact-list article:first-child{padding-top:0}
+.compact-list time{font-size:13px}

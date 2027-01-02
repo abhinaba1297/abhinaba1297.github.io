@@ -54,7 +54,7 @@
     }).join('');
   }
   function professional(d) {
-    return arr(d.sections).map(g=>'<section class="group"><h2>'+esc(g.title)+'</h2><div>'+arr(g.entries).map(x=>'<article>'+(x.period?'<time>'+esc(x.period)+'</time>':'')+'<h3>'+linkedTitle(x)+'</h3>'+paras(x.details)+(Array.isArray(x.bullets)&&x.bullets.some(v=>str(v).trim())?'<ul class="detail-list">'+x.bullets.filter(v=>str(v).trim()).map(v=>'<li>'+esc(v)+'</li>').join('')+'</ul>':'')+'</article>').join('')+'</div></section>').join('');
+    return arr(d.sections).map(g=>'<section class="group'+(/^(selected conference talks|presentations|patent applications)$/i.test(str(g.title).trim())?' compact-list':'')+'"><h2>'+esc(g.title)+'</h2><div>'+arr(g.entries).map(x=>'<article>'+(x.period?'<time>'+esc(x.period)+'</time>':'')+'<h3>'+linkedTitle(x)+'</h3>'+paras(x.details)+(Array.isArray(x.bullets)&&x.bullets.some(v=>str(v).trim())?'<ul class="detail-list">'+x.bullets.filter(v=>str(v).trim()).map(v=>'<li>'+esc(v)+'</li>').join('')+'</ul>':'')+'</article>').join('')+'</div></section>').join('');
   }
   function publications(d) { return arr(d.papers).map(x=>'<article class="entry"><time>'+esc(x.period)+'</time><div><small>'+esc(x.category)+'</small><h3>'+linkedTitle(x)+'</h3>'+paras(x.details)+'</div></article>').join(''); }
   function gallery(d) {return arr(d.photos).filter(x=>url(x.photo,true)).map(x=>'<figure><a href="'+esc(url(x.photo,true))+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(url(x.photo,true))+'" alt="'+esc(x.title)+'" loading="lazy"></a><figcaption><h3>'+esc(x.title)+'</h3>'+esc(x.caption)+' '+external(x.url,'Source')+'</figcaption></figure>').join('');}
